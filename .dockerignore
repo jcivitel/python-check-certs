@@ -33,4 +33,4 @@ tests/
 secrets/
 config/
 # Exclude documentation if not needed in image
-docs/
+docs/.venv
